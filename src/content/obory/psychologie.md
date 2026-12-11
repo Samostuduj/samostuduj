@@ -82,7 +82,21 @@ Psychologie ti sedne, pokud tě zajímá, *proč* lidé dělají to, co dělají
 
 ### Znalosti vs. razítka
 
-Vědění nemá vrátnici: všechno, co se učí na vysoké škole, můžeš nastudovat i mimo ni, do stejné hloubky. Co samostudiem nezískáš, je úřední razítko — a některé *činnosti* na něj zákon váže: bez předepsaného vzdělání a výcviku nemůžeš vést psychoterapii nebo pracovat jako klinický psycholog ve zdravotnictví. To je ale fakt o regulaci konkrétních činností, ne strop tvých znalostí. „Psycholog" v právním smyslu je nálepka, ne měřítko toho, čemu rozumíš.
+Teorii nehlídá žádná vrátnice: co se učí na vysoké škole, můžeš nastudovat i mimo ni, do stejné hloubky. Co samostudiem nezískáš, je úřední razítko — a některé *činnosti* na něj zákon váže: bez předepsaného vzdělání a výcviku nemůžeš vést psychoterapii nebo pracovat jako klinický psycholog ve zdravotnictví. To je fakt o regulaci konkrétních činností, ne strop tvých znalostí. „Psycholog" v právním smyslu je nálepka, ne měřítko toho, čemu rozumíš. A naopak: i dokonale nastudovaná teorie ještě není řemeslo — o tom je následující sekce.
+
+## Kde tahle znalost končí
+
+Tenhle web ti dá **teorii**: pojmy, modely, výzkum a jak se čte. Dá se zvládnout do hloubky, ale **řemeslo se z teorie neosvojí**. Vést rozhovor, poznat, co člověk potřebuje, nebo se rozhodnout v nejasné situaci se učí jen děláním — se zpětnou vazbou od reality a ideálně od někoho zkušenějšího. Teorie tenhle proces zkrátí a řekne ti, kam se dívat; nahradit ho nemůže, a my to neumíme doručit za tebe.
+
+Jak moc to bolí, záleží na konkrétní činnosti, ne na oboru jako celku:
+
+- **Číst výzkum, posuzovat zdroje, rozumět sobě a ostatním.** Tady dostaneš skoro všechno. Praxe dodá cvik. Zpětná vazba je **levná** — omyl poznáš hned a nanejvýš ti vyjde špatný závěr.
+- **Naslouchat blízkým a podpořit je v běžných věcech.** Tady dostaneš pojmy a zásady dobrého naslouchání. Praxe dodá cit pro člověka a situaci a poznání, kdy to přerůstá tvoje možnosti. Zpětná vazba je **levná**, ale škodu může nést druhý člověk, proto je důležité umět včas odkázat dál.
+- **Navrhovat a vyhodnocovat studie.** Tady dostaneš metodologii a statistiku. Praxe dodá úsudek: co se vyplatí měřit, kde se data dají přečíst špatně. Zpětná vazba je **drahá** — chyba se ukáže po měsících sběru dat, nebo až při odborném posouzení, a pomoct ti může jen zkušený člověk. Škodou je hlavně chybný závěr.
+- **Vést terapii, poradenství nebo diagnostiku.** Tady dostaneš přehled přístupů a důkazů o jejich účinku. Praxe dodá stovky hodin s klienty pod supervizí. Zpětná vazba je **drahá**: sama o sobě chybu nepoznáš (klient, kterému to nepomohlo, se často nevrátí) a zkoušet na lidech je nemožné bez dohledu. Škodu nese klient.
+- **Práce s člověkem v akutní krizi (např. sebevražedné myšlenky).** Tady dostaneš jen to, jak krizi poznat a kam odkázat. Zbytek dodá praxe. Zpětná vazba je **nebezpečná**: chyba se nedá vzít zpět a nese ji druhý člověk. Rozpoznat krizi a předat dál je malá a samostatná dovednost; vést krizovou intervenci je jiná věc.
+
+Tohle není zákaz, ale informace, aby bylo jasné, kde končí to, co ti z textu opravdu vyroste, a co už musí dodat praxe s lidmi, kteří obor dělají. Co si z ní vezmeš, je na tobě.
 
 ## Na co si dát pozor
 
