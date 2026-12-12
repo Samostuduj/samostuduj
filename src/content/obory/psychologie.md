@@ -86,7 +86,7 @@ Teorii nehlídá žádná vrátnice: co se učí na vysoké škole, můžeš stu
 
 ## Kde tahle znalost končí
 
-Tenhle web ti dá **teorii**: pojmy, modely, teorii výzkumu a jak se čte. Dá se zvládnout do hloubky. **Řemeslo se ale z teorie neosvojí**. Vést rozhovor. Poznat, co člověk potřebuje. Rozhodnout v nejasné situaci. To se učí jen děláním — se zpětnou vazbou od reality a ideálně od někoho zkušenějšího. Teorie tenhle proces zkrátí a řekne ti, kam se dívat; nahradit ho nemůže.
+Tenhle web ti dá **teorii**: pojmy, modely, výzkum a jak se čte. Dá se zvládnout do hloubky. **Řemeslo se ale z teorie neosvojí**. Vést rozhovor. Poznat, co člověk potřebuje. Rozhodnout v nejasné situaci. To se učí jen děláním — se zpětnou vazbou od reality a ideálně od někoho zkušenějšího. Teorie tenhle proces zkrátí a řekne ti, kam se dívat; nahradit ho nemůže.
 
 Jak moc to vadí, záleží na konkrétní činnosti, ne na oboru jako celku:
 
@@ -96,7 +96,7 @@ Jak moc to vadí, záleží na konkrétní činnosti, ne na oboru jako celku:
 - **Vést terapii, poradenství nebo diagnostiku.** Tady dostaneš přehled přístupů a důkazů o jejich účinku. Praxe dodá stovky hodin s klienty pod supervizí. Zpětná vazba je **drahá**: sama o sobě chybu často nepoznáš (klient, kterému to nepomohlo, se často nevrátí). A zkoušet to na lidech je bez dohledu nezodpovědné. Škodu nese klient.
 - **Práce s člověkem v akutní krizi (např. sebevražedné myšlenky).** Tady dostaneš jen to, jak krizi poznat a kam odkázat. Zbytek dodá praxe. Zpětná vazba je **nebezpečná**: chyba se často nedá vzít zpět a nese ji druhý člověk. Rozpoznat krizi a předat dál je malá a samostatná dovednost; vést krizovou intervenci je jiná věc.
 
-Nejde nutně o zákaz, ale o upřímnou informaci. Mělo by být jasné, kde končí to, co ti dokáže text opravdu předat, a co už musí dodat praxe s lidmi, kteří v oboru dělají. Psychologie je nuancovaný obor a samotné učebnice dodávají jen zlomek toho, co se pokrývá na vysokých školách.
+Tohle není zákaz, ale informace. Mělo by být jasné, kde končí to, co ti dokáže text opravdu předat, a co už musí dodat praxe s lidmi, kteří v oboru dělají.
 
 ## Na co si dát pozor
 
