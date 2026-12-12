@@ -19,6 +19,8 @@ tags: []
 <!-- Osnova sekcí (podrobně viz /prispet):
      – Úvod ......... co obor zkoumá; bez výčtu podoborů; odkaž příbuzné obory
      – Je to pro tebe? ... koho baví/frustruje; co umět předem; Den v praxi; znalosti vs. razítka
+     – Kde tahle znalost končí ... co tu čtenář dostane vs. co dodá praxe; po činnostech: zpětná
+                       vazba levná/drahá/nebezpečná a komu hrozí škoda. Informace, ne zákaz.
      – Na co si dát pozor ... úskalí samostudia oboru; jak je poznat a obejít
      – Mýty .......... nadpis = mýtus, text = vyvrácení
      – Mapa oboru .... MAPA, NE ÚZEMÍ: jedna věta na položku; dlouhé věci → /blog
@@ -32,6 +34,8 @@ tags: []
 ## Je to pro tebe?
 
 ### Znalosti vs. razítka
+
+## Kde tahle znalost končí
 
 ## Na co si dát pozor
 
